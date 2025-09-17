@@ -1,0 +1,14 @@
+/* 1. Todos los elementos <h1> en verde */
+h1 {
+    color: green;
+}
+
+/* 2. Clase blue → texto azul */
+.blue {
+    color: blue;
+}
+
+/* 3. ID red → texto rojo */
+#red {
+    color: red;
+}
